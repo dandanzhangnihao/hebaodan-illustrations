@@ -18,7 +18,9 @@
 
 ### 跨项目使用
 
-在 Mac 上下载并解压整个项目，双击根目录的 [install.command](install.command)，也可以在项目根目录运行 `bash install.command`。脚本只复制本地插图技能，不联网，不覆盖其他版本。安装后在新对话中用 `$hebaodan-illustrations` 调用。
+在 Mac 上点 **Code → Download ZIP**，解压整个项目。打开“终端”，输入 `bash` 和一个空格，把解压目录里的 [install.command](install.command) 拖到终端窗口，按回车。这样即使下载版没有双击执行权限也能安装。
+
+如果已在项目根目录打开终端，直接运行 `bash install.command`。脚本只复制本地插图技能，不联网，不覆盖已有的不同版本。安装后在新对话中用 `$hebaodan-illustrations` 调用。
 
 手动安装时，将 [hebaodan-illustrations](.agents/skills/hebaodan-illustrations/) 整个文件夹复制到个人技能目录。Mac 默认位置为 `~/.codex/skills/`。用按路径安装的工具时，仓库内路径为 `.agents/skills/hebaodan-illustrations`。请保留参考图和说明文件的相对路径。
 
