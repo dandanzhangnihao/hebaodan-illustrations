@@ -6,6 +6,12 @@
 
 ![小荷包蛋站在梯子上摘下代表因果的箭头，保留表示相关的点线](.agents/skills/hebaodan-illustrations/assets/examples/05-association.png)
 
+## 2.1 更新
+
+小荷包蛋可以给公众号、科普文章、课件和书稿配图。把一段文字交给它，看看哪里值得让读者停一下，哪里可以用一个动作讲明白。
+
+这次增加了[四个构图示例](.agents/skills/hebaodan-illustrations/references/composition.md)，分别演示查漏、时间先后、单位核对和缺失原因。改图时保留原有信息和字号，按同一版心核对人物比例和留白。示例中的数字仅供理解图意。
+
 ## 开始使用
 
 用 Codex 打开这个项目，在新对话中输入下面任意一句。出图需要可用的图像生成工具。

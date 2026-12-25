@@ -7,8 +7,8 @@ src="$base/.agents/skills/$name"
 root="${CODEX_HOME:-$HOME/.codex}/skills"
 dest="$root/$name"
 fail() { printf '%s\n' "$1" >&2; exit 1; }
-files=(SKILL.md agents/openai.yaml references/{character,scenes,render}.md
-       assets/expressions.png assets/examples/{01-privacy,02-screening,03-missing,04-plan,05-association,06-response}.png)
+files=(SKILL.md agents/openai.yaml references/{character,scenes,composition,render}.md
+       assets/expressions.png assets/examples/{01-privacy,02-screening,03-missing,04-plan,05-association,06-response,net,time,blank,compare}.png)
 for item in "${files[@]}"; do
     [ -s "$src/$item" ] && [ ! -L "$src/$item" ] || fail "缺少有效文件 ${item}，请保留完整项目后重试。"
 done
