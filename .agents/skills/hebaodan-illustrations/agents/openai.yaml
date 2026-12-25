@@ -1,4 +1,4 @@
 interface:
-  display_name: "荷包蛋正文配图"
-  short_description: "用原创小荷包蛋的动作和表情，为临床科研与中文文章绘制手绘插图"
-  default_prompt: "用 $hebaodan-illustrations 为这段正文画一幅荷包蛋插图，用一个动作讲清关键判断，保留白底、暖蛋黄和简短手写批注。"
+  display_name: "荷包蛋正文配图 2.1"
+  short_description: "用小荷包蛋把科研方法、判断依据和易错步骤画成读者能复述的手绘解释图"
+  default_prompt: "用 $hebaodan-illustrations 给这篇文章配图，先挑出值得读者记住的转折，再让小荷包蛋画出依据和下一步，已有图表讲清楚的地方留白。"
